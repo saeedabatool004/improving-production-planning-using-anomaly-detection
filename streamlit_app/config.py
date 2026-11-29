@@ -3,7 +3,7 @@ from pathlib import Path
 # ============================================================================
 # PATHS - SET TO YOUR LOCAL DATASET LOCATION
 # ============================================================================
-DATA_ROOT = Path(r"streamlit_app\skab_dataset")
+DATA_ROOT = Path(r"skab_dataset")
 
 ARTIFACTS_ROOT = Path(__file__).resolve().parent / "artifacts"
 ARTIFACTS_ROOT.mkdir(exist_ok=True)
