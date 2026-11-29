@@ -98,7 +98,7 @@ What the dissertation concludes:
 ├── README.md
 ├── .gitignore
 ├── docs/
-│   └── Improving_Production_Planning_Using_Anomaly_Detection_Dissertation.docx
+│   └── dissertation.pdf
 └── streamlit_app/
     ├── Home.py                 # Dashboard entry point
     ├── pages/                  # Nine dashboard pages
