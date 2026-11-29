@@ -76,8 +76,6 @@ What the dissertation concludes:
 - Most models flagged abnormal behaviour roughly ten minutes before the labelled anomaly period.
 - Precision stayed low for every model (about 0.36 to 0.38), so false positives remain a real problem.
 
-Note: the figures above are taken from the dissertation.
-
 ## Limitations
 
 - **Benchmark scope:** SKAB is a controlled pump testbed and may not reflect a full manufacturing line.
