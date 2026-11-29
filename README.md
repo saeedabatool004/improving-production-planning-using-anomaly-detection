@@ -110,7 +110,7 @@ What the dissertation concludes:
     ├── requirements.txt
     ├── how to run.md           # Original run notes
     ├── .streamlit/config.toml
-    ├── SKAB Dataset/           # SKAB data in its original folder layout
+    ├── skab_dataset/           # SKAB data in its original folder layout
     └── artifacts/              # Saved models, scaler, scores, tables, figures
 ```
 
