@@ -1,0 +1,9 @@
+folder,file_id,sensor,noise_level,rmse
+valve1,0,Temperature,0.0,0.0
+valve1,0,Temperature,0.05,0.05162012862160102
+valve1,0,Temperature,0.1,0.0990654555188705
+valve1,0,Temperature,0.2,0.20089416529853724
+valve1,0,Voltage,0.0,0.0
+valve1,0,Voltage,0.05,0.05021955241630505
+valve1,0,Voltage,0.1,0.0986882358103079
+valve1,0,Voltage,0.2,0.19779253018977783
