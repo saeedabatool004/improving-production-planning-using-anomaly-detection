@@ -3,7 +3,7 @@ from pathlib import Path
 # ============================================================================
 # PATHS - SET TO YOUR LOCAL DATASET LOCATION
 # ============================================================================
-DATA_ROOT = Path(r"C:\Users\musab\OneDrive\Documents\Mahnoor Client\Production Anamoly Detection\streamlit_app\SKAB Dataset")
+DATA_ROOT = Path(r"streamlit_app\skab_dataset")
 
 ARTIFACTS_ROOT = Path(__file__).resolve().parent / "artifacts"
 ARTIFACTS_ROOT.mkdir(exist_ok=True)
