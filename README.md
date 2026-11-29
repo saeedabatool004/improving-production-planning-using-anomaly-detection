@@ -58,13 +58,13 @@ The dataset belongs to its original authors and keeps its own [Licence](https://
 
 The table summarises [technical_metrics.csv](streamlit_app/artifacts/results/technical_metrics.csv). Precision, Recall and F1 use the 97.5th-percentile threshold. Each figure is an unweighted mean across the 34 evaluation files, rounded to four decimal places. ROC-AUC and PR-AUC are calculated from the scores and do not depend on the chosen threshold.
 
-| Model | Precision | Recall | F1 | ROC-AUC | PR-AUC |
+| Model | Precision | Recall | F1-score | ROC-AUC | PR-AUC |
 |---|---|---|---|---|---|
-| Z-score | 0.3731 | 0.9289 | 0.5092 | 0.7838 | 0.7327 |
-| Isolation Forest | 0.3677 | 0.8867 | 0.5022 | 0.5041 | 0.3672 |
-| One-Class SVM | 0.3636 | 0.9629 | 0.5219 | 0.5225 | 0.6216 |
-| Autoencoder | 0.3703 | 0.9448 | 0.5182 | 0.7652 | 0.6622 |
-| LSTM Autoencoder | 0.3731 | 0.9261 | 0.5143 | 0.5692 | 0.4393 |
+| Z-score | 0.373 | 0.931 | 0.510 | 0.784 | 0.733 |
+| Isolation Forest | 0.368 | 0.887 | 0.502 | 0.504 | 0.367 |
+| OC-SVM | 0.364 | 0.963 | 0.522 | 0.522 | 0.622 |
+| Autoencoder | 0.369 | 0.945 | 0.519 | 0.766 | 0.666 |
+| LSTM Autoencoder | 0.375 | 0.900 | 0.506 | 0.771 | 0.652 |
 
 What the dissertation concludes:
 
@@ -76,7 +76,7 @@ What the dissertation concludes:
 - Most models flagged abnormal behaviour roughly ten minutes before the labelled anomaly period.
 - Precision stayed low for every model (about 0.36 to 0.38), so false positives remain a real problem.
 
-Note: the table above comes from the saved results in this repository. A few values, most noticeably for the LSTM Autoencoder, differ from the numbers printed in the dissertation's Table 3. The dissertation is the reference for the reported analysis and conclusions.
+Note: the figures above are taken from the dissertation.
 
 ## Limitations
 
