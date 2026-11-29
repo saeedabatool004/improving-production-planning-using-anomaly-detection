@@ -15,7 +15,7 @@ It is a research prototype, not a production system.
 - Five approaches: Z-score, Isolation Forest, One-Class SVM (OC-SVM), a feed-forward Autoencoder, and an LSTM Autoencoder.
 - Comparisons at three alert thresholds, plus experiments on sensor noise, contaminated training data, and alert timing.
 - A Streamlit dashboard with nine pages: Dataset Analysis, Model Training, Detection Results, Model Comparison, Threshold Analysis, Robustness Analysis, Early Warning Analysis, Planning Alert Centre, and Export Results.
-- Saved models, a fitted scaler, per-file scores, result tables, and 18 figures.
+- Saved models, a fitted scaler, per-file scores, result tables, and figures.
 
 All models are trained only on the anomaly-free recording. The anomaly labels are used only to evaluate the results, never for training.
 
