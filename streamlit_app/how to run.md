@@ -1,6 +1,5 @@
 
 ## Name: Saeeda Batool
-## Registeraton No. 2025886688
 
 ### How to Run the Streamlit Dashboard
 
