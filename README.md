@@ -52,7 +52,7 @@ The eight sensor inputs are Accelerometer1RMS, Accelerometer2RMS, Current, Press
 Original source: https://github.com/waico/SKAB
 Citation: I. D. Katser and V. O. Kozitsin, "Skoltech Anomaly Benchmark (SKAB)", Kaggle, 2020, doi:10.34740/KAGGLE/DSV/1693952
 
-SKAB is third-party material. Its inclusion here does not make it part of any proposed licence for my own code. See Third-party notices(streamlit_app/skab_dataset/NOTICE.md) before redistributing it.
+SKAB is third-party material. Its inclusion here does not make it part of any proposed licence for my own code. See [Third-party notices](streamlit_app/skab_dataset/NOTICE.md) before redistributing it.
 
 ## Experimental results
 
