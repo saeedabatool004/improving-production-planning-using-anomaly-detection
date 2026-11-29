@@ -5,7 +5,7 @@ Saeeda Batool · Dissertation dated August 2026
 
 I developed this project for my MSc dissertation at the University of Strathclyde. It looks at how anomaly detection on industrial sensor data could help production planners spot abnormal equipment behaviour early enough to decide when to investigate it.
 
-I compared four machine-learning models with a statistical Z-score baseline using the Skoltech Anomaly Benchmark (SKAB), and brought the experiments together in a Streamlit dashboard. This repository contains the application, the dataset used in the experiments, the saved results, and my [dissertation](docs/dissertation.pdf).
+I compared four machine-learning models with a statistical Z-score baseline using the Skoltech Anomaly Benchmark (SKAB), and brought the experiments together in a Streamlit dashboard. This repository contains the application, the dataset used in the experiments, the saved results, and my [dissertation](docs/Improving_Production_Planning_Using_Anomaly_Detection_Dissertation.docx).
 
 It is a research prototype, not a production system.
 
@@ -98,7 +98,6 @@ Note: the table above comes from the saved results in this repository. A few val
 ```
 .
 ├── README.md
-├── LICENSE
 ├── .gitignore
 ├── docs/
 │   └── Improving_Production_Planning_Using_Anomaly_Detection_Dissertation.docx
@@ -116,8 +115,6 @@ Note: the table above comes from the saved results in this repository. A few val
     ├── SKAB Dataset/           # SKAB data in its original folder layout
     └── artifacts/              # Saved models, scaler, scores, tables, figures
 ```
-
-Keep the application folder named `streamlit_app`, with `SKAB Dataset` inside it, so the imports and dataset paths resolve correctly.
 
 ## Getting started
 
@@ -153,19 +150,21 @@ Model names accepted by `--models`: `zscore`, `isolation_forest`, `ocsvm`, `auto
 
 Some files in `artifacts/models/` and `artifacts/scalers/` are Python pickle files (`.pkl`). Only load pickle files from sources you trust, or retrain the models with `train_all.py`.
 
-## Licence
+## Licence and rights
 
 Different parts of this repository have different rights:
 
-| Part | Licence |
+| Part | Rights |
 |---|---|
-| Source code (`streamlit_app/*.py`, `components/`, `pages/`) | MIT, see [LICENSE](LICENSE) |
-| SKAB dataset (`streamlit_app/SKAB Dataset/`) | GPL-3.0, owned by the original SKAB authors |
+| Source code (`streamlit_app/*.py`, `components/`, `pages/`) | Copyright © 2026 Saeeda Batool. All rights reserved. |
+| SKAB dataset (`streamlit_app/SKAB Dataset/`) | GPL-3.0, owned by the original SKAB authors. See the `LICENSE` and `NOTICE.md` files in that folder. |
 | Dissertation (`docs/`) | Copyright © 2026 Saeeda Batool. All rights reserved. |
+
+**Source code:** © 2026 Saeeda Batool. All rights reserved. The code is publicly viewable for review and learning, but no licence for reuse, modification or redistribution is granted. Please contact me for permission.
 
 **Dissertation:** © 2026 Saeeda Batool. All rights reserved. The dissertation is publicly viewable, but no licence for reuse or redistribution is granted. Short extracts may be quoted with proper citation, as is normal academic practice. Please contact me for any other permission.
 
-Public availability on GitHub is not the same as a reuse licence. The MIT licence shown for this repository applies only to my source code, not to the dissertation or the SKAB dataset. The SKAB data and any other third-party material remain the property of their original owners, and I claim no ownership of them.
+Public availability on GitHub is not the same as a reuse licence. The SKAB data and any other third-party material remain the property of their original owners, and I claim no ownership of them. The saved models, scores and results in `artifacts/` were produced from the SKAB data.
 
 ## Citation
 
@@ -191,4 +190,4 @@ Thanks to my dissertation supervisor and the academic staff at the University of
 ## Contact
 
 Saeeda Batool
-[saeeda.batool004@gmail.com]
+saeeda.batool004@gmail.com
