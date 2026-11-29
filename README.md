@@ -56,7 +56,7 @@ The dataset belongs to its original authors and keeps its own [Licence](https://
 
 ## Experimental results
 
-The table summarises [technical_metrics.csv](streamlit_app/artifacts/results/technical_metrics.csv). Precision, Recall and F1 use the 97.5th-percentile threshold. Each figure is an unweighted mean across the 34 evaluation files, rounded to four decimal places. ROC-AUC and PR-AUC are calculated from the scores and do not depend on the chosen threshold.
+The table below reproduces Table 3 of the dissertation: average performance of each model at the 97.5th-percentile threshold, across the 34 labelled evaluation files. ROC-AUC and PR-AUC are calculated from the scores and do not depend on the chosen threshold.
 
 | Model | Precision | Recall | F1-score | ROC-AUC | PR-AUC |
 |---|---|---|---|---|---|
