@@ -5,7 +5,7 @@ Saeeda Batool · Dissertation dated August 2026
 
 I developed this project for my MSc dissertation at the University of Strathclyde. It looks at how anomaly detection on industrial sensor data could help production planners spot abnormal equipment behaviour early enough to decide when to investigate it.
 
-I compared four machine-learning models with a statistical Z-score baseline using the Skoltech Anomaly Benchmark (SKAB), and brought the experiments together in a Streamlit dashboard. This repository contains the application, the dataset used in the experiments, the saved results, and my [dissertation](docs/Improving_Production_Planning_Using_Anomaly_Detection_Dissertation.docx).
+I compared four machine-learning models with a statistical Z-score baseline using the Skoltech Anomaly Benchmark (SKAB), and brought the experiments together in a Streamlit dashboard. This repository contains the application, the dataset used in the experiments, the saved results, and my [dissertation](docs/dissertation.pdf).
 
 It is a research prototype, not a production system.
 
